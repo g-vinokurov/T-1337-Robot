@@ -8,7 +8,7 @@ from collections import deque
 CTRL_HOST = '192.168.4.1'
 CTRL_PORT = 80
 
-VIDEO_HOST = '192.168.4.100'
+VIDEO_HOST = '192.168.4.3'
 VIDEO_PORT = 8000
 
 class FastPygameClient:
